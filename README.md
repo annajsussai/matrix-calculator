@@ -1,13 +1,14 @@
 <div align="center">
   <img src="./assets/logo.jpg" width="320" alt="Logos da Etec de Itanhaém e do Centro Paula Souza">
   <h1>Calculadora de Matrizes: Determinantes, Sistemas Lineares e Matriz Inversa</h1>
-  <p><strong>Etec de Itanhaém • Estudos Avançados em Matemática e suas Tecnologias (2023)</strong></p>
+  <p><strong>Etec de Itanhaém • Estudos Avançados em Matemática e suas Tecnologias</strong></p>
 </div>
 
 <div align="center">
   <img src="https://img.shields.io/badge/HTML-5-orange" alt="HTML">
   <img src="https://img.shields.io/badge/CSS-3-blue" alt="CSS">
   <img src="https://img.shields.io/badge/JavaScript-Math.js-yellow" alt="JavaScript e Math.js">
+  <img src="https://img.shields.io/badge/Ano-2023-6f42c1" alt="Ano 2023">
 </div>
 
 <div align="center">
@@ -28,7 +29,7 @@ O projeto foi desenvolvido em **2023**, na **Etec de Itanhaém**, para a unidade
 
 ---
 
-## 🧮 Funcionalidades
+## Funcionalidades
 
 <div align="center">
   <table>
@@ -57,7 +58,7 @@ O projeto foi desenvolvido em **2023**, na **Etec de Itanhaém**, para a unidade
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 - **HTML** - Estrutura da página e dos campos das matrizes.
 - **CSS (Grid e Flexbox)** - Estilização da interface, animação de entrada e adaptação a telas menores.
@@ -65,7 +66,7 @@ O projeto foi desenvolvido em **2023**, na **Etec de Itanhaém**, para a unidade
 
 ---
 
-## 📱 Interface
+## Interface
 
 - **Layout adaptável:** duas colunas em telas grandes e uma coluna em telas de até `768px`.
 - **Animações:** os elementos entram na tela com uma transição suave em CSS.
@@ -74,7 +75,7 @@ O projeto foi desenvolvido em **2023**, na **Etec de Itanhaém**, para a unidade
 
 ---
 
-## 🚀 Como Usar
+## Como Utilizar?
 
 1. Acesse [https://annajsussai.github.io/matrix-calculator/](https://annajsussai.github.io/matrix-calculator/).
 2. Insira os valores na calculadora desejada.
